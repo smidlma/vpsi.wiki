@@ -1,17 +1,20 @@
 # Software Development Life Cycle
 Standardní softwarový proces, využívaný naší firmou, se skládá z níže pospaných kroků.
 
-Záznam o každé schůzce je veden v podobě [Meeting Minutes](https://eforms.com/download/2020/10/Meeting-Minutes-Template.pdf)
+Záznam o každé schůzce je veden v podobě [Meeting Minutes Template](https://eforms.com/download/2020/10/Meeting-Minutes-Template.pdf)
 
 
 
 ## Requirements
-* Posouzení přijaté zakázky a prvotních požadavků
+* Posouzení přijaté zakázky a prvotních požadavků. -> Výstup v podobě reportu: [New Project Template](https://github.com/smidlma/vpsi/files/8154702/new_project_report_form.pdf)
+
     * Business analytik
-* Zápis o schůzi s klientem a upřesnění požadavků zakázky. 
+* Zápis o schůzi s klientem a upřesnění požadavků zakázky. -> Výstup zapsán v: [Meeting Minutes Template](https://eforms.com/download/2020/10/Meeting-Minutes-Template.pdf)
+
     * Project manager
     * Vzorový postup a otázky template.md
-* Vytvoření systémových požadavků. (Use case)
+* Vytvoření systémových požadavků. -> Výstup v podobě zapsání usecasů: [Use Case Template](https://github.com/smidlma/vpsi/files/8154774/Use.Case.Template.01.pdf)
+
     * Software engeneer, Project manager
 * Prvotní nacenění v rámci předchozích zkušeností s typem požadavků.
     * Business analytik, Project manager
