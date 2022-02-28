@@ -8,7 +8,7 @@ Záznam o každé schůzce je veden v podobě [Meeting Minutes Template](https:/
 ## Requirements
 * Posouzení přijaté zakázky a prvotních požadavků. -> Výstup v podobě reportu: [New Project Template](https://github.com/smidlma/vpsi/files/8154702/new_project_report_form.pdf)
 
-    * Business analytik
+    * [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik)
 * Zápis o schůzi s klientem a upřesnění požadavků zakázky. -> Výstup zapsán v: [Meeting Minutes Template](https://eforms.com/download/2020/10/Meeting-Minutes-Template.pdf)
 
     * Project manager
@@ -17,9 +17,9 @@ Záznam o každé schůzce je veden v podobě [Meeting Minutes Template](https:/
 
     * Software engeneer, Project manager
 * Prvotní nacenění v rámci předchozích zkušeností s typem požadavků.
-    * Business analytik, Project manager
+    * [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik), Project manager
 * Schválení projektu
-    * Business analytik, Project manager, CEO
+    * [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik), Project manager, CEO
 
 <img src="https://user-images.githubusercontent.com/58640322/156014169-5112d986-b374-46c9-bd5d-58430f5ff335.png" width="700px"/>
 
