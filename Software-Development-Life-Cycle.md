@@ -33,4 +33,8 @@ Volba správné architekrury v závislosti na hardwarových a softwarových mož
 Výsledkem analýzy jsou modely popisující datovou struktůru softwaru a [Software Design Report](https://en.wikipedia.org/wiki/Critical_path_method)
 
 ## Implementation
+V inplementaci následujeme několik pravidel.
+* Verzování kódu
+* Jmenné konvence
+*
 ## Testing
