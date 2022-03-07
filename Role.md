@@ -14,5 +14,5 @@ Projektový manažer zodpovídá za plánování, organizování, řízení a ko
 
 ## Software engineer
 
-[Popis profese a požadavků](https://en.wikipedia.org/wiki/Software_engineering)
+[Popis profese a požadavků](https://easyladys.com/cs/issues/37528)
 
