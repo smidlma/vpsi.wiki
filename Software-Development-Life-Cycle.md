@@ -30,7 +30,7 @@ V analýze neboli návrhu softwarového designu, se soustředíme na zkušenosti
 
 Volba správné architekrury v závislosti na hardwarových a softwarových možností.
 
-Výsledkem analýzy jsou modely popisující datovou struktůru softwaru a Software design report
+Výsledkem analýzy jsou modely popisující datovou struktůru softwaru a [Software Design Report](https://en.wikipedia.org/wiki/Critical_path_method)
 
 ## Implementation
 ## Testing
