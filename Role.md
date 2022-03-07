@@ -13,6 +13,7 @@ Projektový manažer zodpovídá za plánování, organizování, řízení a ko
 [Popis profese a požadavků](https://nsp.cz/jednotka-prace/projektovy-manazer)
 
 ## Software engineer
+Tato profese zahrnuje kombinaci povinností obou specialit: programátor a inženýr. Typicky, programátor - je osoba, která se zabývá vývojem různých místech, a inženýr - kdo je budování osad a kreseb.
 
 [Popis profese a požadavků](https://easyladys.com/cs/issues/37528)
 
