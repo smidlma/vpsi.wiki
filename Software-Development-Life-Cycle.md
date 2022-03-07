@@ -15,8 +15,9 @@ Záznam o každé schůzce je veden v podobě [Meeting Minutes Template](https:/
     * Vzorový postup a otázky template.md
 * Vytvoření systémových požadavků. -> Výstup v podobě zapsání usecasů: [Use Case Template](https://github.com/smidlma/vpsi/files/8154774/Use.Case.Template.01.pdf)
 
-    * Software engeneer,[Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager)
-* Prvotní nacenění v rámci předchozích zkušeností s typem požadavků.
+    * [Software engineer](https://github.com/smidlma/vpsi/wiki/Role#software-engineer),[Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager)
+* Prvotní nacenění v rámci předchozích zkušeností s typem požadavků. -> [Initial Pricing Template](https://github.com/smidlma/vpsi/files/8198838/initial_pricing.pdf)
+
     * [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik), [Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager)
 * Schválení projektu
     * [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik), [Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager), [CEO](https://github.com/smidlma/vpsi/wiki/Role#ceo)
