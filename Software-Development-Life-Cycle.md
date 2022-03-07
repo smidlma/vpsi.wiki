@@ -34,7 +34,7 @@ Výsledkem analýzy jsou modely popisující datovou struktůru softwaru a [Soft
 
 ## Implementation
 V inplementaci následujeme několik pravidel.
-* Verzování kódu
+* Git
 * Jmenné konvence
 *
 ## Testing
