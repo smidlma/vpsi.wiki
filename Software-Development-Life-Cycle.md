@@ -19,7 +19,7 @@ Záznam o každé schůzce je veden v podobě [Meeting Minutes Template](https:/
 * Prvotní nacenění v rámci předchozích zkušeností s typem požadavků.
     * [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik), [Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager)
 * Schválení projektu
-    * [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik), [Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager), CEO
+    * [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik), [Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager), [CEO](https://github.com/smidlma/vpsi/wiki/Role#ceo)
 
 <img src="https://user-images.githubusercontent.com/58640322/156014169-5112d986-b374-46c9-bd5d-58430f5ff335.png" width="700px"/>
 
