@@ -8,20 +8,25 @@ Záznam o každé schůzce je veden v podobě [Meeting Minutes Template](https:/
 ## Requirements
 * Posouzení přijaté zakázky a prvotních požadavků. -> Výstup v podobě reportu: [New Project Template](https://github.com/smidlma/vpsi/files/8154702/new_project_report_form.pdf)
 
-    * [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik)
+    * R [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik)
 * Zápis o schůzi s klientem a upřesnění požadavků zakázky. -> Výstup zapsán v: [Meeting Minutes Template](https://eforms.com/download/2020/10/Meeting-Minutes-Template.pdf)
 
-    * [Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager)
+    * R [Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager)
     * Vzorový postup a otázky template.md
 * Vytvoření systémových požadavků. -> Výstup v podobě zapsání usecasů: [Use Case Template](https://github.com/smidlma/vpsi/files/8154774/Use.Case.Template.01.pdf)
 
-    * [Software engineer](https://github.com/smidlma/vpsi/wiki/Role#software-engineer), [Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager)
+    * R [Software engineer](https://github.com/smidlma/vpsi/wiki/Role#software-engineer), A [Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager)
 * Prvotní nacenění v rámci předchozích zkušeností s typem požadavků. -> [Initial Pricing Template](https://github.com/smidlma/vpsi/files/8198838/initial_pricing.pdf)
 
-    * [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik), [Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager)
+    * R [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik), I [Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager)
 * Schválení projektu
-    * [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik), [Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager), [CEO](https://github.com/smidlma/vpsi/wiki/Role#ceo)
+    * R [Business analytik](https://github.com/smidlma/vpsi/wiki/Role#business-analytik), I [Project manager](https://github.com/smidlma/vpsi/wiki/Role#project-manager), A [CEO](https://github.com/smidlma/vpsi/wiki/Role#ceo)
 
+### Úrovně
+* R - Zodpobědná osoba
+* I - Informativní charakter
+* A - Schvalovatel
+### Postup schvalování zakázky
 <img src="https://user-images.githubusercontent.com/58640322/156014169-5112d986-b374-46c9-bd5d-58430f5ff335.png" width="700px"/>
 
 
