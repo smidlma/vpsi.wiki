@@ -1,11 +1,16 @@
 # Implementation
 
 Popis základních pravidel implementace našich projektů.
-
 ## Jira
- * Vytvorit issue
+<img width="1200" alt="image" src="https://user-images.githubusercontent.com/58640322/160425463-b1f48517-2025-4d3a-9b5e-e9102eb34f7c.png">
+
+
+## Jira task life-cycle
+<img src="https://user-images.githubusercontent.com/58640322/160421544-f3eff093-2f94-4912-92a6-087c1a90331b.JPEG" width="600"/>
+
+
 ## Git
-Verzovací systém github.com
+Verzovací systém [github.com](github.com)
 
 
 ### WorkFlow
@@ -13,4 +18,27 @@ Verzovací systém github.com
 
 ## Naming convention
 
-## 
+```ts
+foo: string = "Hello"
+interface Foo{
+name: string
+age: number
+}
+
+const fn = (val:string):string => {
+return val
+}
+
+class Greeter {
+  greeting: string;
+ 
+  constructor(message: string) {
+    this.greeting = message;
+  }
+ 
+  greet() {
+    return "Hello, " + this.greeting;
+  }
+}
+ 
+```
