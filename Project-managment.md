@@ -15,3 +15,11 @@ Plánování průběhu projktu s nejdelší možným odhadem (Průchod nejdelš�
 Example image:
 
 <img src="https://user-images.githubusercontent.com/58640322/156010150-686c78aa-bdbf-4823-933b-9f72db5c4f14.png" width="450px" />
+
+
+## Reporty
+Vykazování práce za určité období, update managmentu s nejnovějšími informacemi a nadcházejícími úkoly.
+### Pravidelný report
+* 1x týdně pondělí 9:00
+### Bussines report
+* 1x měsičně pátek 10:00
