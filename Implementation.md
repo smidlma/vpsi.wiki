@@ -1,6 +1,11 @@
 # Implementation
 
 Popis základních pravidel implementace našich projektů.
+
+## Agilní vývoj SCRUM
+* týdenní interval, stand up co 2 dny
+[https://potifob.cz/SCRUM](https://potifob.cz/SCRUM)
+
 ## Jira
 <img width="1200" alt="image" src="https://user-images.githubusercontent.com/58640322/160425463-b1f48517-2025-4d3a-9b5e-e9102eb34f7c.png">
 
