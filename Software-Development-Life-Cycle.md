@@ -34,7 +34,6 @@ Výsledkem analýzy jsou modely popisující datovou struktůru softwaru a [Soft
 
 ## Implementation
 V inplementaci následujeme několik pravidel.
-* Git
-* Jmenné konvence
-*
+[Implementace](https://github.com/smidlma/vpsi/wiki/Implementation)
+
 ## Testing
