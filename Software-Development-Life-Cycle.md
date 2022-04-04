@@ -42,3 +42,7 @@ V inplementaci následujeme několik pravidel.
 [Implementace](https://github.com/smidlma/vpsi/wiki/Implementation)
 
 ## Testing
+Testování softwaru je empirický technický výzkum kvality testovaného produktu nebo služby prováděný za účelem poskytnout získané informace všem zainteresovaným (=stakeholdrům). Testování tedy představuje zejména hledání určitých informací o daném produktu zkoumáním daného produktu.
+
+![V-Model-for-Software-Testing-Process](https://user-images.githubusercontent.com/54187149/161568135-6a8ef965-b954-45f9-9484-4eab3666baae.png)
+
